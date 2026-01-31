@@ -1,0 +1,288 @@
+[
+  {
+  "id": "Pos_Fun_0001",
+  "name": "Simple present tense",
+  "type": "positive",
+  "input": "mama kanna yanavaa",
+  "expectedContains": "කන්න"
+},
+  {
+  "id": "Pos_Fun_0002",
+  "name": "Interrogative sentence",
+  "type": "positive",
+  "input": "obata kohomadha?",
+  "expectedContains": "කොහොමද"
+},
+   {
+  "id": "Pos_Fun_0003",
+  "name": "Imperative command",
+  "type": "positive",
+  "input": "vahaama methanata enna",
+  "expectedContains": "වහාම"
+},
+ {
+  "id": "Pos_Fun_0004",
+  "name": "Negative sentence",
+  "type": "positive",
+  "input": "mama ehema karanne naehae",
+  "expectedContains": "නැහැ"
+},
+  {
+  "id": "Pos_Fun_0005",
+  "name": "Compound sentence",
+  "type": "positive",
+  "input": "Mama bath kanava saha thea bonavaa",
+  "expectedContains": "බත්"
+},
+  {
+  "id": "Pos_Fun_0006",
+  "name": "Future tense",
+  "type": "positive",
+  "input": "api labana sathiye akkage nivasata enavaa",
+  "expectedContains": "ලබන"
+},
+  {
+    "id": "Pos_Fun_0007",
+    "name": "Complex sentence",
+    "type": "positive",
+    "input": "oyaa enavaanam mama thava velaa balan innavaa",
+    "expectedContains": "ඔයා එනවානම් මම තව වෙලා බලන් ඉන්නවා"
+  },
+  {
+    "id": "Pos_Fun_0008",
+    "name": "Polite request",
+    "type": "positive",
+    "input": "karunaakaralaa mata podi udhavvak karanna puluvandha",
+    "expectedContains": "කරුනාකරලා මට පොඩි උදව්වක් කරන්න පුලුවන්ද"
+  },
+  {
+  "id": "Pos_Fun_0009",
+  "name": "Informal phrasing",
+  "type": "positive",
+  "input": "uba idhiripath kiriima mehema karapan",
+  "expectedContains": "ඉදිරිපත්"
+},
+  {
+    "id": "Pos_Fun_0010",
+    "name": "Pronoun plural",
+    "type": "positive",
+    "input": "api adha havasata muhudu verale raella paaganna yamu",
+    "expectedContains": "අපි අද හවසට මුහුඩු වෙරලෙ රැල්ල පාගන්න යමු"
+  },
+  {
+    "id": "Pos_Fun_0011",
+    "name": "Joined English terms",
+    "type": "positive",
+    "input": "mata dhaval kaeema eka kanna thiyenavaa",
+    "expectedContains": "මට දවල් කෑම එක කන්න තියෙනවා"
+  },
+  {
+  "id": "Pos_Fun_0012",
+  "name": "Numbers & currency",
+  "type": "positive",
+  "input": "mata aruuta ru: 3000 dhenna thiyenava",
+  "expectedContains": "3000"
+},
+  {
+  "id": "Pos_Fun_0013",
+  "name": "General instruction sentence translation",
+  "type": "positive",
+  "input": "puluvan tharam ikmanata methanata enna",
+  "expectedContains": "ඉක්මනට මෙතනට"
+},
+  {
+  "id": "Pos_Fun_0014",
+  "name": "Question sentence translation",
+  "type": "positive",
+  "input": "oya kohomadha inne",
+  "expectedContains": "කොහොමද"
+},
+  {
+    "id": "Pos_Fun_0015",
+    "name": "Place names",
+    "type": "positive",
+    "input": "api gaalu gihilla muhudhu veralata yamu",
+    "expectedContains": "අපි ගාලු ගිහිල්ල මුහුදු වෙරලට යමු"
+  },
+  {
+    "id": "Pos_Fun_0016",
+    "name": "short sentence  expressing refusal",
+    "type": "positive",
+    "input": "ovu mata me dheya epaa",
+    "expectedContains": "ඔවු මට මෙ දෙය එපා"
+  },
+  {
+  "id": "Pos_Fun_0017",
+  "name": "Polite request sentence translation",
+  "type": "positive",
+  "input": "karunakarala mata udhav karanna",
+  "expectedContains": "උදව්"
+},
+  {
+    "id": "Pos_Fun_0018",
+    "name": "Negative sentence",
+    "type": "positive",
+    "input": "mama ehema karanne naehae",
+    "expectedContains": "මම එහෙම කරන්නේ නැහැ"
+  },
+  {
+    "id": "Pos_Fun_0019",
+    "name": "Singular pronoun",
+    "type": "positive",
+    "input": "eyaa adha karyaalayata giyaa",
+    "expectedContains": "එයා අද කර්යාලයට ගියා"
+  },
+  {
+    "id": "Pos_Fun_0020",
+    "name": "Sentence expressing tiredness",
+    "type": "positive",
+    "input": "mata harima mahnsiyi",
+    "expectedContains": "මට හරිම"
+  },
+  {
+    "id": "Pos_Fun_0021",
+    "name": "Question polite",
+    "type": "positive",
+    "input": "oyaata puLuvannam mata eeka kiyanna puluvandha?",
+    "expectedContains": "ඔයාට පුළුවන්නම් මට ඒක කියන්න පුලුවන්ද?"
+  },
+  {
+  "id": "Pos_Fun_0022",
+  "name": "Future action sentence translation",
+  "type": "positive",
+  "input": "heta api gamata yamu",
+  "expectedContains": "හෙට"
+},
+  {
+    "id": "Pos_Fun_0023",
+    "name": "Slang but readable",
+    "type": "positive",
+    "input": "siraavata ekanam aeththa",
+    "expectedContains": "සිරාවට එකනම් ඇත්ත"
+  },
+ {
+  "id": "Pos_Fun_0024",
+  "name": "Emphasis with intensifier",
+  "type": "positive",
+  "input": "oyaanam adha venadhatath vadaa harima lassanayi",
+  "expectedContains": "ලස්සනයි"
+},
+  {
+    "id": "Neg_Fun_0001",
+    "name": "joined words without proper spacing",
+    "type": "negative", 
+    "input": "mamakannayanavaa",
+    "expectedContains": "මමකන්නයනවා"
+  },
+  {
+    "id": "Neg_Fun_0002",
+    "name": "Incorrect word segmentation due to joined words",
+    "type": "negative",
+    "input": "mamaheta panthiya navaa",
+    "expectedContains": "මමහෙ ටපන්තිය නවා"
+  },
+   {
+  "id": "Neg_Fun_0003",
+  "name": "Symbols and numbers mixed with Singlish text",
+  "type": "negative",
+  "input": "mama gedhara yanavaa @ 7.30PM #bus$ eka %ennae",
+  "expectedContains": ""
+},
+ {
+  "id": "Neg_Fun_0004",
+  "name": "Irregular spacing and line breaks with excessive punctuation",
+  "type": "negative",
+  "input": "mama    gedhara     yanavaa.\n\noyaa      enne\nkawadhadha???",
+  "expectedContains": ""
+},
+{
+  "id": "Neg_Fun_0005",
+  "name": "Excessive punctuation and symbols (robustness validation)",
+  "type": "negative",
+  "input": "mama kanna yanavaa!!!???###@@@ oyath enavaadha???!!!",
+  "expectedContains": ""
+},
+{
+  "id": "Neg_Fun_0006",
+  "name": "Mixed English slang with emojis",
+  "type": "negative",
+  "input": "ya buddy thats nice😁. mata gihilla text ekak dhanna",
+  "expectedContains": ""
+},
+{
+  "id": "Neg_Fun_0007",
+  "name": "Joined words and missing spaces causing segmentation failure",
+  "type": "negative",
+  "input": "mama kannayanavaa namuthmatabutheka hambune naehae",
+  "expectedContains": ""
+},
+ {
+  "id": "Neg_Fun_0008",
+  "name": "Sentence with spelling errors and informal grammar",
+  "type": "negative",
+  "input": "mama gedhara yanavaa namuth vahina nisa daenma yanne venne nae",
+  "expectedContains": ""
+},
+ {
+  "id": "Neg_Fun_0009",
+  "name": "Excessive slang with repeated characters and symbols",
+  "type": "negative",
+  "input": "hari hari api oba kivva vaede karannam!!!",
+  "expectedContains": ""
+},
+{
+  "id": "Neg_Fun_0010",
+  "name": "Punctuation-only input",
+  "type": "negative",
+  "input": "!!!???",
+  "expectedContains": ""
+},
+{
+  "id": "Pos_UI_0001",
+  "name": "Real-time Sinhala output update while typing",
+  "type": "positive",
+  "input": "mama kanna yanava. oyata puLuvandha enna maath ekka. api ikmanata yamu.",
+  "expectedContains": ""
+}
+
+
+
+
+
+
+  
+
+  
+  
+  
+  
+
+  
+   
+
+  
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+]
